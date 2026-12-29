@@ -1,11 +1,14 @@
-<div align="center">
+# My Application
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A React + TypeScript + Tailwind CSS rewrite of the **My Application** Android Jetpack Compose starter project.
 
-  <h1>Built with AI Studio</h2>
+## Features
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- Preserves the Material 3 light and dark color schemes (`#6650A4`, `#625B71`, `#7D5260`, `#D0BCFF`, `#CCC2DC`, `#EFB8C8`) and `bodyLarge` typography.
+- Renders the full-viewport `Greeting` view displaying `"Hello Android!"`.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Scripts
 
-</div>
+- `npm run dev` — Start the Vite development server on port 3000 (`0.0.0.0:3000`).
+- `npm run build` — Type-check and build the production bundle.
+- `npm run lint` — Run ESLint across the codebase.

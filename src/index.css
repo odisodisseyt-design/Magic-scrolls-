@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --color-purple-80: #D0BCFF;
+  --color-purple-grey-80: #CCC2DC;
+  --color-pink-80: #EFB8C8;
+
+  --color-purple-40: #6650A4;
+  --color-purple-grey-40: #625B71;
+  --color-pink-40: #7D5260;
+
+  --color-surface-light: #FFFBFE;
+  --color-on-surface-light: #1C1B1F;
+  --color-surface-dark: #1C1B1F;
+  --color-on-surface-dark: #E6E1E5;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+  }
+
+  body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--color-surface-light);
+    color: var(--color-on-surface-light);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    body {
+      background-color: var(--color-surface-dark);
+      color: var(--color-on-surface-dark);
+    }
+  }
+}
